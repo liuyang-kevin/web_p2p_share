@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# deployment docs (contains server IP, domain, paths)
+docs/deployment.md
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
